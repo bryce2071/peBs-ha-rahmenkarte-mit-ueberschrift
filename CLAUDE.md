@@ -19,3 +19,13 @@
 - `getGridOptions` übernimmt die Werte der inneren Karte und gibt festen Zeilenzahlen eine Zeile für den Kopf dazu.
 - Der Editor nutzt `ha-form` (Überschrift, Icon, darunter Schriftgröße und -stärke in einer `grid`-Zeile mit leerem `name`, die Daten bleiben flach) und für die innere Karte Home Assistants internes `hui-card-element-editor` (wie der Stapel- und der Bedingungs-Editor). Fehlt dieses Element, zeigt er nach 4 s einen Hinweis auf den Code-Editor. `GUImode-changed` der inneren Karte wird abgefangen, sonst schaltet der Dialog seinen eigenen Code-Knopf um.
 - `test/test_karte.js` spielt Kopf, Schriftgröße/-stärke, innere Karte, Rasteroptionen und Editor mit Attrappen durch: `node test/test_karte.js peBs-rahmen-card.js` (läuft auch in der Action „Prüfen“).
+
+## Veröffentlichung: Lizenz, Haftungsausschluss, keine echten Daten
+
+Das Repo ist öffentlich. Seit 6.12.2026 gilt (so für alle peBs-Repos festgelegt):
+
+- Lizenz MIT (Datei `LICENSE`). Die README endet mit dem Abschnitt „Haftungsausschluss“ (privates Hobbyprojekt,
+  kostenlos und ohne Gewähr, Nutzung auf eigene Gefahr, darunter eine englische Zeile) – beim Überarbeiten der
+  README stehen lassen.
+- Tests, Beispiele und Kommentare nur mit erfundenen Namen und Orten (z. B. „Musterstadt“): keine echten Namen,
+  Adressen, Koordinaten, Kennzeichen, Vertrags- oder Versichertennummern, Zugangsdaten oder Messwerte.
