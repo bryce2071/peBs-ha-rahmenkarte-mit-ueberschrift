@@ -14,7 +14,7 @@ border, so both look like one card. German user interface.*
 ## Installation
 
 1. **Einstellungen → Marketplace → Über Link hinzufügen** und
-   `https://github.com/bryce2071/peBs-Rahmenkarte-mit--berschrift` eintragen (Typ *Dashboard*), dann
+   `https://github.com/bryce2071/peBs-ha-rahmenkarte-mit-ueberschrift` eintragen (Typ *Dashboard*), dann
    **peBs Rahmen mit Überschrift** herunterladen. Die Ressource trägt der Marketplace selbst ein.
 2. Browser bzw. App einmal neu laden. Danach steht „peBs Rahmen mit Überschrift“ in der Kartenauswahl.
 
